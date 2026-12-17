@@ -1,0 +1,5 @@
+.env
+*.exe
+*.prof
+*.log
+coverage.out
